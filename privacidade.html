@@ -1,66 +1,91 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Política de Privacidade — FarmaBattle</title>
-  <meta name="description" content="Política de Privacidade do FarmaBattle: Quiz de Farmácia.">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade — FarmaBattle</title>
+<meta name="description" content="Como o FarmaBattle trata dados: armazenamento local, conta online opcional, anúncios, compras e exclusão.">
+<link rel="icon" href="img/favicon.png">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
-    <h1>Política de Privacidade</h1>
-    <p class="meta"><strong>Aplicativo:</strong> FarmaBattle: Quiz de Farmácia<br>
-      <strong>Responsável:</strong> Wender Ferreira<br>
-      <strong>País:</strong> Brasil<br>
-      <strong>Contato de privacidade:</strong> <a href="mailto:wenderjordy@gmail.com">wenderjordy@gmail.com</a><br>
-      <strong>Última atualização:</strong> 14 de dezembro de 2026</p>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo"><div class="faixa">
+<a class="marca" href="index.html"><img src="img/icone.webp" width="42" height="42" alt=""><span>Farma<b>Battle</b></span></a>
+<nav aria-label="Principal"><ul><li><a href="index.html">Início</a></li><li><a href="privacidade.html" aria-current="page">Privacidade</a></li><li><a href="termos.html">Termos de Uso</a></li><li><a href="suporte.html">Suporte</a></li><li><a href="excluir-conta.html">Excluir conta</a></li></ul></nav>
+</div></header>
+<main id="conteudo">
+<div class="leitura">
+<h1>Política de Privacidade</h1>
+<p class="atualizado">Aplicativo: FarmaBattle (Android, pacote <code>com.wenderferreira.farmabattle</code>) · Última atualização: 17 de dezembro de 2026</p>
 
-    <p>Esta política explica como a versão 1.0 do FarmaBattle trata informações no dispositivo do usuário.</p>
+<div class="aviso"><strong>Resumo.</strong> Na versão atual (<code>1.7.9+23</code>, teste fechado), os modos individuais funcionam sem cadastro e guardam seus dados apenas no aparelho. A infraestrutura de conta online (Supabase) e as compras comerciais (Google Play) estão <strong>desativadas</strong> neste build de teste, e o apoio voluntário via Pix está <strong>oculto</strong>. A integração com Google AdMob/UMP está presente usando exclusivamente <strong>IDs oficiais de teste</strong>. Não vendemos dados pessoais.</div>
 
-    <h2>1. Resumo</h2>
-    <p>O FarmaBattle funciona localmente, sem cadastro ou login. A versão 1.0 não contém anúncios, ferramentas de análise, rastreamento ou SDKs de atribuição e não solicita acesso à internet. O aplicativo não coleta automaticamente nome, e-mail, telefone, localização, contatos, fotos, câmera, microfone ou dados de saúde. Se o usuário contatar o suporte por e-mail, serão recebidas apenas as informações que ele enviar voluntariamente.</p>
+<h2>1. Responsável e contato</h2>
+<p>Responsável pelo tratamento: Wender Ferreira, desenvolvedor individual, Brasil.<br>
+Contato para privacidade e para exercer seus direitos: <a href="mailto:wenderjordy@gmail.com">wenderjordy@gmail.com</a>.</p>
 
-    <h2>2. Informações armazenadas no dispositivo</h2>
-    <p>Para oferecer o jogo e os recursos de aprendizagem, o aplicativo guarda localmente:</p>
-    <ul>
-      <li>preferências de música, efeitos sonoros e redução de animações;</li>
-      <li>histórico de respostas, questões erradas, favoritas e desempenho;</li>
-      <li>estado de sessões em andamento;</li>
-      <li>histórico de questões apresentadas, usado para reduzir repetições;</li>
-      <li>reportes de questões preparados pelo próprio usuário.</li>
-    </ul>
-    <p>Essas informações não são enviadas automaticamente ao responsável pelo aplicativo nem a terceiros. Elas permanecem sob a proteção e os controles do sistema Android no aparelho.</p>
+<h2>2. Dados guardados somente no seu aparelho</h2>
+<p>Sem criar conta, o aplicativo salva localmente, no armazenamento do próprio app: configurações (som, animações, lembretes), progresso e histórico de respostas, questões favoritas e erradas, controle para não repetir questões, desempenho por setor, progresso na Academia e no Laboratório de Cálculos, missões, Desafio Diário, Battle Boss, casos clínicos, fila local de reportes e partida salva. Esses dados não são enviados a nós.</p>
+<p>Você pode apagar os dados de aprendizagem em <strong>Configurações → Limpar dados de aprendizagem</strong>, ou todos os dados pelo Android (<em>Configurações → Apps → FarmaBattle → Armazenamento → Limpar dados</em>) ou desinstalando o app.</p>
 
-    <h2>3. Reportar uma questão</h2>
-    <p>Quando o usuário escolhe reportar uma questão, o aplicativo prepara um texto com o identificador e a versão da questão, a versão do banco, a versão do aplicativo, o motivo selecionado e um comentário opcional. O Android abre a interface de compartilhamento, e somente o usuário escolhe se deseja enviar, qual aplicativo utilizar e quem será o destinatário.</p>
-    <p class="notice">Não inclua no comentário nome, telefone, e-mail, dados clínicos ou outras informações pessoais. Depois que o usuário escolhe outro aplicativo para compartilhar o reporte, esse aplicativo passa a tratar o conteúdo conforme a própria política de privacidade.</p>
+<h2>3. Conta FarmaBattle Online (opcional, quando ativada)</h2>
+<p>Para jogar online é preciso criar uma conta. Nesse caso tratamos:</p>
+<ul>
+  <li><strong>Cadastro e acesso:</strong> e-mail, senha (armazenada pelo provedor de autenticação de forma protegida, nunca em texto aberto), identificador da conta e dados técnicos da sessão; códigos enviados por e-mail para confirmação e recuperação de senha.</li>
+  <li><strong>Perfil público:</strong> apelido e avatar escolhido entre os mascotes do jogo; preferências de privacidade (aparecer no ranking, mostrar status online, aceitar convites para salas).</li>
+  <li><strong>Partidas e competição:</strong> filas, salas, partidas, respostas enviadas, tempo, pontuação, resultado, abandono, histórico de questões vistas, pontuação de ranking, temporadas, ligas, inscrições em campeonatos e troféus.</li>
+  <li><strong>Relações entre jogadores:</strong> pedidos de amizade, amizades e bloqueios.</li>
+  <li><strong>Segurança:</strong> contadores de requisições e registros técnicos do provedor, como data, hora e endereço IP, para prevenir abuso e manipulação de resultados.</li>
+</ul>
+<p>Não pedimos nome civil, CPF, telefone, localização, contatos, número de CRF nem dados de saúde.</p>
 
-    <h2>4. Contato voluntário e suporte</h2>
-    <p>Ao enviar uma mensagem para o suporte, o usuário fornece voluntariamente seu endereço de e-mail, o conteúdo da mensagem e os metadados técnicos normalmente associados ao correio eletrônico. Essas informações são usadas somente para responder à solicitação, investigar o problema relatado e manter a segurança do atendimento.</p>
-    <p>As mensagens são processadas pelo serviço de e-mail utilizado pelo remetente e pela conta Gmail do responsável, sujeitas também às políticas desses provedores. Elas são mantidas somente pelo período necessário ao atendimento e a obrigações legais, e o usuário pode solicitar a exclusão pelo próprio endereço de contato.</p>
-    <p>Este site é hospedado pelo GitHub Pages e não utiliza cookies, formulários ou ferramentas de análise adicionados pelo responsável. O GitHub pode processar dados técnicos de acesso, como endereço IP e registros de requisição, conforme a <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">Declaração de Privacidade do GitHub</a>.</p>
+<h2>4. Reporte de questões</h2>
+<p>Ao tocar em <strong>Reportar problema</strong>, você escolhe a categoria do erro e pode escrever uma descrição opcional. O reporte (identificador e versão da questão, categoria/tema, tipo de problema, descrição opcional, data e versão do app) é salvo em fila local no aparelho e só é sincronizado com o servidor <strong>Supabase</strong> quando um backend estiver configurado no build (no build de teste fechado atual sem servidor configurado, permanece apenas na fila local ou pode ser compartilhado manualmente pelo usuário). Não inclua dados pessoais ou de saúde na descrição.</p>
 
-    <h2>5. Retenção e exclusão</h2>
-    <p>Os dados locais permanecem no aparelho enquanto forem necessários ao funcionamento dos recursos ou até serem apagados. O usuário pode apagar dados de aprendizagem pelas configurações disponíveis no FarmaBattle. Limpar os dados do aplicativo nas configurações do Android ou desinstalá-lo remove as informações locais.</p>
-    <p>Como não mantemos contas ou banco de dados de usuários em servidores, não existe cadastro remoto a excluir.</p>
+<h2>5. Anúncios — Google AdMob e Consentimento UMP</h2>
+<p>O aplicativo inclui a integração com o Google AdMob e a plataforma de consentimento do Google (UMP) para:</p>
+<ul>
+  <li><strong>Banners adaptativos:</strong> exibidos de forma discreta na parte inferior de telas específicas de navegação e resumo (Menu inicial, Hub da Academia, Ranking, Perfil, Missões e Resultados). Não são exibidos durante perguntas, partidas ranqueadas, Battle Boss, casos clínicos, duelos ou resolução de exercícios do Laboratório de Cálculos.</li>
+  <li><strong>Anúncios recompensados opcionais e intersticiais:</strong> acionados apenas por escolha do usuário (dica ou segunda chance) ou após conclusão de partidas solo respeitando intervalos de frequência, nunca durante perguntas e sem conceder vantagem em modos competitivos.</li>
+</ul>
+<p>Na versão atual em teste fechado (<code>1.7.9+23</code>), são utilizados exclusivamente <strong>IDs oficiais de teste do Google AdMob</strong>. Antes de solicitar qualquer anúncio, o app verifica <code>ConsentInformation.instance.canRequestAds()</code> pela UMP. Quando anúncios comerciais forem ativados, o SDK do Google poderá tratar identificador de publicidade, endereço IP, dados técnicos do dispositivo e interações com anúncios conforme a <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">política do Google para parceiros</a>. Você pode redefinir ou excluir o identificador de publicidade nas configurações do Android.</p>
 
-    <h2>6. Compartilhamento e segurança</h2>
-    <p>Não vendemos, alugamos ou compartilhamos automaticamente dados. O compartilhamento de um reporte ocorre somente por ação explícita do usuário. O aplicativo utiliza o isolamento de aplicativos do Android; a segurança física e lógica do aparelho também depende das configurações adotadas pelo usuário.</p>
+<h2>6. Compras e apoio voluntário — Google Play e Pix</h2>
+<p>No build de teste fechado atual (<code>1.7.9+23</code>), as compras comerciais no Google Play (FarmaBattle Premium) estão <strong>desativadas</strong> e a seção opcional de apoio voluntário via Pix está <strong>oculta</strong>. Quando o Premium estiver ativo em versão comercial futura, a compra será processada pela Google Play Store sem que armazenemos dados de cartão, com validação autoritativa no servidor (fail-closed quando indisponível) e supressão dos anúncios para assinantes ativos.</p>
 
-    <h2>7. Público</h2>
-    <p>O FarmaBattle é destinado a pessoas com 18 anos ou mais, especialmente estudantes adultos e profissionais de Farmácia. Não é direcionado a crianças ou adolescentes e não coleta intencionalmente dados pessoais desses públicos.</p>
+<h2>7. Notificações</h2>
+<p>Se você permitir, o app agenda lembretes locais do Desafio Diário no próprio aparelho. Não usamos servidor de notificações. A permissão de inicialização do aparelho serve apenas para restaurar os lembretes após reiniciar. Você pode desativá-los no app ou no Android.</p>
 
-    <h2>8. Conteúdo educativo e saúde</h2>
-    <p>O FarmaBattle é um jogo educativo e recreativo de referência e educação farmacêutica. Não presta atendimento, diagnóstico ou prescrição e não substitui bula, protocolos atualizados, avaliação clínica ou orientação de profissional de saúde. O conteúdo pode conter imprecisões ou ficar desatualizado.</p>
+<h2>8. Com quem os dados são compartilhados</h2>
+<ul>
+  <li><strong>Supabase</strong> — infraestrutura da conta online (autenticação, banco de dados, funções de servidor e tempo real), como operador, podendo usar servidores fora do Brasil.</li>
+  <li><strong>Google</strong> — anúncios (AdMob/UMP) e compras (Google Play), quando ativados.</li>
+  <li><strong>Outros jogadores</strong> — veem seu apelido, avatar, resultados de partidas e, se você permitir, sua posição no ranking e status online.</li>
+  <li><strong>Autoridades</strong> — somente quando exigido por lei.</li>
+</ul>
+<p>Não vendemos dados pessoais e não usamos dados de partidas para publicidade.</p>
 
-    <h2>9. Direitos e contato</h2>
-    <p>Como o responsável não recebe os dados locais descritos nesta política, não possui cópia remota do progresso para consultar, corrigir ou excluir. O usuário pode solicitar informações ou a exclusão de mensagens de suporte enviando um pedido para <a href="mailto:wenderjordy@gmail.com">wenderjordy@gmail.com</a>.</p>
+<h2>9. Segurança</h2>
+<p>As comunicações usam conexão criptografada (HTTPS). Na conta online, cada jogador só acessa os próprios dados; respostas e pontuações são validadas no servidor; chaves administrativas ficam apenas no servidor. Nenhum sistema é totalmente imune a falhas.</p>
 
-    <h2>10. Alterações desta política</h2>
-    <p>Esta política será atualizada antes da inclusão de recursos que mudem o tratamento de dados, como contas, partidas online, publicidade ou compras. A versão vigente será publicada nesta mesma página, com a data de atualização.</p>
+<h2>10. Retenção e exclusão</h2>
+<p>Dados locais permanecem no aparelho até você apagá-los. Dados da conta online ficam guardados enquanto a conta existir. Você pode excluir a conta no app (<strong>FarmaBattle Online → Meu perfil → Excluir conta</strong>, com confirmação de senha) ou pedir a exclusão pela página <a href="excluir-conta.html">Excluir conta e dados</a>. A exclusão remove a conta de autenticação e os registros vinculados a ela. Registros técnicos e cópias de segurança do provedor podem permanecer por período limitado, apenas para segurança e obrigações legais. Em partidas já disputadas, o resultado pode continuar registrado para o adversário sem identificar você.</p>
 
-    <footer><a href="index.html">Início</a> · <a href="termos.html">Termos de Utilização</a> · <a href="suporte.html">Suporte</a></footer>
-  </main>
+<h2>11. Seus direitos (LGPD)</h2>
+<p>Você pode pedir confirmação do tratamento, acesso, correção, anonimização, portabilidade, informação sobre compartilhamento, revogação de consentimento e eliminação de dados, nos termos da Lei 13.709/2018, pelo contato <a href="mailto:wenderjordy@gmail.com">wenderjordy@gmail.com</a>. Também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</p>
+
+<h2>12. Público</h2>
+<p>O FarmaBattle é voltado a pessoas com <strong>18 anos ou mais</strong>, especialmente estudantes adultos e profissionais de Farmácia. Não é direcionado a crianças ou adolescentes e não coleta intencionalmente dados pessoais desses públicos.</p>
+
+<h2>13. Alterações</h2>
+<p>Mudanças relevantes serão publicadas nesta página, com nova data, antes de entrarem em vigor.</p>
+</div>
+</main>
+<footer><div class="faixa">
+<p><strong>FarmaBattle</strong> — jogo educativo de Farmácia para Android. Desenvolvedor individual: Wender Ferreira, Brasil.</p>
+<p>Conteúdo educativo e recreativo: não substitui bula, norma vigente, avaliação clínica ou orientação profissional.</p>
+<p><a href="privacidade.html">Política de Privacidade</a> · <a href="termos.html">Termos de Uso</a> · <a href="suporte.html">Suporte</a> · <a href="excluir-conta.html">Excluir conta e dados</a></p>
+</div></footer>
 </body>
 </html>
